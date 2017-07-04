@@ -21,6 +21,6 @@ Our first topic will be about planning your network defense. every solid and rel
 * How?
     * Will it be a Physical deployment or a virtual deployment?
 
-###Concept
+### Concept
 
 A typical defense in depth network would have a Router or Firewall at the "Head" of the network, followed by a firewall behind it, and then your clients. You might consider adding another router after your rear firewall, but keep in mind the this may impact performance on your network.
