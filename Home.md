@@ -1,5 +1,5 @@
 Welcome to the NSSB wiki!
-### A collection of computer and network security related projects###
+### A collection of computer and network security related projects
 * Building a defense in depth network
 
 * Scripting
